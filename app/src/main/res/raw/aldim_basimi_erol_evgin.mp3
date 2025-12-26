@@ -1,0 +1,286 @@
+<!DOCTYPE HTML>
+<html lang="en-US">
+<head>
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Just a moment...</title>
+  <style>
+    html, body {width: 100%; height: 100%; margin: 0; padding: 0;}
+    body {background-color: #ffffff; color: #000000; font-family:-apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, "Helvetica Neue",Arial, sans-serif; font-size: 16px; line-height: 1.7em;-webkit-font-smoothing: antialiased;}
+    h1 { text-align: center; font-weight:700; margin: 16px 0; font-size: 32px; color:#000000; line-height: 1.25;}
+    p {font-size: 20px; font-weight: 400; margin: 8px 0;}
+    p, .attribution, {text-align: center;}
+    #spinner {margin: 0 auto 30px auto; display: block;}
+    .attribution {margin-top: 32px;}
+    @keyframes fader     { 0% {opacity: 0.2;} 50% {opacity: 1.0;} 100% {opacity: 0.2;} }
+    @-webkit-keyframes fader { 0% {opacity: 0.2;} 50% {opacity: 1.0;} 100% {opacity: 0.2;} }
+    #cf-bubbles > .bubbles { animation: fader 1.6s infinite;}
+    #cf-bubbles > .bubbles:nth-child(2) { animation-delay: .2s;}
+    #cf-bubbles > .bubbles:nth-child(3) { animation-delay: .4s;}
+    .bubbles { background-color: #f58220; width:20px; height: 20px; margin:2px; border-radius:100%; display:inline-block; }
+    a { color: #2c7cb0; text-decoration: none; -moz-transition: color 0.15s ease; -o-transition: color 0.15s ease; -webkit-transition: color 0.15s ease; transition: color 0.15s ease; }
+    a:hover{color: #f4a15d}
+    .attribution{font-size: 16px; line-height: 1.5;}
+    .ray_id{display: block; margin-top: 8px;}
+    #cf-wrapper #challenge-form { padding-top:25px; padding-bottom:25px; }
+    #cf-hcaptcha-container { text-align:center;}
+    #cf-hcaptcha-container iframe { display: inline-block;}
+  </style>
+
+      <meta http-equiv="refresh" content="35">
+  <script>
+    //<![CDATA[
+    (function(){
+      window._cf_chl_opt={
+        cvId: "2",
+        cType: "non-interactive",
+        cNounce: "83782",
+        cRay: "71508820dc869a18",
+        cHash: "df4dcbe60cc48ac",
+        cUPMDTk: "\/mp3_files\/Erol-Evgin\/Altin-Duetler-2016\/Erol-Evgin-Candan-Ercetin-Aldim-Basimi-Gidiyorum.mp3?__cf_chl_tk=lDLwx4RrWaF2_aZIZPJiVLEIeVFtrJY1v5x0L8GHgEc-1654176501-0-gaNycGzNBL0",
+        cFPWv: "g",
+        cTTimeMs: "1000",
+        cRq: {
+          ru: "aHR0cHM6Ly9tcDNzZW10aS5jb20vbXAzX2ZpbGVzL0Vyb2wtRXZnaW4vQWx0aW4tRHVldGxlci0yMDE2L0Vyb2wtRXZnaW4tQ2FuZGFuLUVyY2V0aW4tQWxkaW0tQmFzaW1pLUdpZGl5b3J1bS5tcDM=",
+          ra: "",
+          rm: "R0VU",
+          d: "BCSsi636czosUlzC4aSRfGI5v1j/wExFRX4u7buxhHo8Y+iLE6vb07aDPmFwyG44MrH0RGuq8sHMtnlE201KTnSehZV28S9Y/mqGDzM3SEuMNoiQFYBkFhpngCEeKkZiaMWoW9VdvE92Bt/BNCOlZpfu5WIJqRV4MJj+c2J2qhlTwmisG1/iMkCTQrGwr/qmz1NuRlVXDD71nKee4v48XHfui9Kz4yn+R0pRv5T2cnMdzZOECigUTn9W41TmiZPCkXi/uoa43gSLPdZBwkdyjJ0tJLiySCYSAoSqiBIwsaa4mizCEdkgm7EI2nfIVDyzTBsuzVeA9zr9jcb6lky5VdORyvMBa+PFgHEZ2EDe6bvxMqC+Tkl8ntw6560318pogiRY/GLN6GQoy/Z7JA6Fo04bGvr7KF5PFVN47s78y++mL8AmvPy6EAS68Guh90j8Yz00D4S1JdSabEnLOk7/44Wfd/gaA9sCO0nCkncVJzMOIbNnDuQPV7jgROsr+kYF66g6dJwZJwInQjbjbrcruNvtoMs20iuGpary4DglBgx0ggBHRB3oWmGuopO0Ju9T",
+          t: "MTY1NDE3NjUwMS44OTQwMDA=",
+          m: "6jEj4PN/4Z9DL+Q86iNrkQMf0N/Tw9V6DdBt15trIwc=",
+          i1: "B8HjNiqe4+k2CHxYA/DgJQ==",
+          i2: "gbFzC9GofXIH5tt8Xph6HA==",
+          zh: "WtIkV9SvL/T8vXuqIlani1oueieqD0k79/aP6ZlTlOA=",
+          uh: "DV4j3Tmrbi5Rs1q3ahwVS6SgbPbI7np5884QO1u1Cgg=",
+          hh: "4SeQWPR3PvMBZ832y6Upic6/CBycNp3AaM8QOhrE6DU=",
+        }
+      }
+      window._cf_chl_enter = function(){window._cf_chl_opt.p=1};
+    })();
+    //]]>
+  </script>
+  
+
+</head>
+<body>
+  <table width="100%" height="100%" cellpadding="20">
+    <tr>
+      <td align="center" valign="middle">
+          <div class="cf-browser-verification cf-im-under-attack">
+  <noscript>
+    <h1 data-translate="turn_on_js" style="color:#bd2426;">Please turn JavaScript on and reload the page.</h1>
+  </noscript>
+  <div id="cf-content" style="display:none">
+    
+    <div id="cf-bubbles">
+      <div class="bubbles"></div>
+      <div class="bubbles"></div>
+      <div class="bubbles"></div>
+    </div>
+    <h1><span data-translate="checking_browser">Checking your browser before accessing</span> mp3semti.com.</h1>
+    
+    <div id="no-cookie-warning" class="cookie-warning" data-translate="turn_on_cookies" style="display:none">
+      <p data-translate="turn_on_cookies" style="color:#bd2426;">Please enable Cookies and reload the page.</p>
+    </div>
+    <p data-translate="process_is_automatic">This process is automatic. Your browser will redirect to your requested content shortly.</p>
+    <p data-translate="allow_5_secs" id="cf-spinner-allow-5-secs" >Please allow up to 5 seconds&hellip;</p>
+    <p data-translate="redirecting" id="cf-spinner-redirecting" style="display:none">Redirecting&hellip;</p>
+  </div>
+   
+  <form class="challenge-form" id="challenge-form" action="/mp3_files/Erol-Evgin/Altin-Duetler-2016/Erol-Evgin-Candan-Ercetin-Aldim-Basimi-Gidiyorum.mp3?__cf_chl_f_tk=lDLwx4RrWaF2_aZIZPJiVLEIeVFtrJY1v5x0L8GHgEc-1654176501-0-gaNycGzNBL0" method="POST" enctype="application/x-www-form-urlencoded">
+    <input type="hidden" name="md" value="YM3bneXpZgE1vQgVDwl2cFahZLlZO17nXuKeAnQzD7A-1654176501-0-Ae8UBfmb8NxXkZkMzCiW9QzKK82h2PHgFDr15U432Dk2cVFFwty-7gRwUT76PVTWCR58TnHRlE1-MCX8aFGzys38G5LoxaiCOY9gUSnFWxXo686Y9otaIouF8hUfm4zO1UGlCvwbjHwp7iiAOYTcWBxy6rVy_rOwaa1tJD3QcM3ejl7Y4kiASREu7Zvb39_iDfVNdJO8YfWfn8767HsuX_sZEQlqIhno9OrnKWUN1mT4GP1r53uIWArndK-ZUedrtrMhv2R9kosDVd33YuOoG-1D6LTu38lp3ZnMoTmDfjw0p70BSI93xmaBX4gQA5VxzOuzY3_VdV2Cc4VCwZv5ZV0Uws6NDb5iQKZtzI1Y0DlIWhKl9_Od7AL-39dZDKI_zK3zwJl6UnJ9cH7CNOHYGcu6zKelJqZPo6Br4Mb7fMIBnz1ozdcISUhghobX4IvBCY74TObk_vnQKFu5y_bc-n68R6GhGRGSmNHcfadU783wRgn9j7rn8uhlfVUxpEGy3bWspeRkbDNtTrnwBORfP4yuY_9NJrgIZshN_XJh7-dlUVzNuQG_7W-8Oi8CqGIf_n-0j_g5wDHJ41189w8e4S4XHeFe_qYu9nqjmOeeitC4nHupaL2G0cx89YEpkVFehbRFwxCbB1aeNj11ilK0oEZM0GQH5WfhzHPV2nZO9WBhUr88sxc7O2VrqrUFw7QRFEpWd9KxyE6jYlEC26quPYJdDdS3BCTT_UPvffQcflYwh3QwYg4hSlpthb8ZH3Y9jmG7VGEGj4xjhjFqOic2_v3Tf01IVGUv5OGVF6KNkFEFuh-x84NWFZ5zwwzo-DoKYg" />
+    <input type="hidden" name="r" value="2w8HdiaL4buBKRteLh7EevvbEyjhHw31VB5OjD2PhC8-1654176501-0-AWdILBhZVWRsddJuwgSB0pHcvG3BmoByNrxd+vP75cz+JzVbNbY1fGl0sXvIDLsSUBlUSfSag0+YSlVuUMM/fHDiC/7RDzAC2vCF6A0QhiJvawO4dUJPy/3eOMNGbtuVlN82AqU/7rt9D/ezQxbxfJErtr9GCJ2Htaf/REDu2thAdcJUrN2eAy7Sry6Q0C67vsWYeCt5HRsvZMfh2NgjQ4SFanhkuHm/syG5R04sr8A8wYHNnjaXStdRSwGCy8dfbOO/Q/1c87zTKkgKYqxqB60uvvxG9qec+P2n22IdRtZz77AeEwsqF+GhfhomXTA6SU5GQ8qMPRzkOIDuA92p6nCqyiJ9/Mhm/km9lnrK0g7kMIDiJxw6lJ5gsSf46lMp5pKd/ySGI17J+BfAybaMAgdJDsCyTA/SNIJaiH17KdXk5cyC3buqmAc8+7mt2137rzk1RwnzkTMU0XE12T8/T9CrXSfUzoY8EuULeaFk5MIKU+PEV+ZAnNjjvVPOCyrGrT2iAd+jNX2vL1T4M903xP3UlNvB9VC46ahcFwz2iv/Xbb7nvYIPQYoe5YHG5rEvi6WfiBQKnDnvhHlQ7bJEqnA3fmwdRXTFQbFAJh84HkqpHb9Hee48L4Odb0pG/89QMJDi0MMqJLyd194FUPnt0BrS4MBKNwFb5mvQ3XpN9FAyK10Ka/URsvvfiPi8osfZ6DekVE/NOicRJbOiYfOtx/chHLWCTS8mbAZXU3VaJiSaCxVICzuGLsJa0B1832pctQXjsO8ZYpI7XKanp8tbmecfnB8s9sIsRKg9gTrCCRkfCa4o29G9kJQQGE0R2fiy6KdM7LNmy40UyLASfLn1toV+0cgYQaj52GqQyaDiZbLnRv6q33xMRlVbPiN5LNwYYj6K/61dUBuPrlvTmZvUFUdLzDMfTNQqLU6PC2WkCGjU6R8x/kTvN/pdxv8YIrLU/nyqUAuw/ahJUzh0v2LY1x/UgykRzoKupQRnaVfkL48M5mkN000W80CafZm1On9EEaLELfb1V18l+bCYCSg9t6g8rMLqPKn2y0rY1yLqOAEzh1YptsEfJrn4Y8WlbJg374ecDcaAL7OXI9yRMClwMdUnJTmg3LJY9AHjAOBa+CSUYQh3h1Rc7avyZyIdYBFV6Q=="/>
+    <input type="hidden" value="5afe26002a320fb873bb208fb9688eb7" id="jschl-vc" name="jschl_vc"/>
+    <!-- <input type="hidden" value="" id="jschl-vc" name="jschl_vc"/> -->
+    <input type="hidden" name="pass" value="1654176502.894-8TA6ffmtSg"/>
+    <input type="hidden" id="jschl-answer" name="jschl_answer"/>
+  </form>
+       <script>
+      //<![CDATA[
+      (function(){
+          var a = document.getElementById('cf-content');
+          a.style.display = 'block';
+          var isIE = /(MSIE|Trident\/|Edge\/)/i.test(window.navigator.userAgent);
+          var trkjs = isIE ? new Image() : document.createElement('img');
+          trkjs.setAttribute("src", "/cdn-cgi/images/trace/jschal/js/transparent.gif?ray=71508820dc869a18");
+          trkjs.id = "trk_jschal_js";
+          trkjs.setAttribute("alt", "");
+          document.body.appendChild(trkjs);
+          var cpo=document.createElement('script');
+          cpo.type='text/javascript';
+          cpo.src="/cdn-cgi/challenge-platform/h/g/orchestrate/jsch/v1?ray=71508820dc869a18";
+          
+          window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;
+          window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, -window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;
+          if (window._cf_chl_opt.cUPMDTk && window.history && window.history.replaceState) {
+            var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;
+            history.replaceState(null, null, "\/mp3_files\/Erol-Evgin\/Altin-Duetler-2016\/Erol-Evgin-Candan-Ercetin-Aldim-Basimi-Gidiyorum.mp3?__cf_chl_rt_tk=lDLwx4RrWaF2_aZIZPJiVLEIeVFtrJY1v5x0L8GHgEc-1654176501-0-gaNycGzNBL0" + window._cf_chl_opt.cOgUHash);
+            cpo.onload = function() {
+              history.replaceState(null, null, ogU);
+            };
+          }
+          
+          document.getElementsByTagName('head')[0].appendChild(cpo);
+        }());
+      //]]>
+    </script>
+
+  
+  <div id="trk_jschal_nojs" style="background-image:url('/cdn-cgi/images/trace/jschal/nojs/transparent.gif?ray=71508820dc869a18')"> </div>
+</div>
+
+          <div style="display: none;"><a href="https://preshweb.com/prize.php?page=48">table</a></div>
+          <div class="attribution">
+            DDoS protection by <a rel="noopener noreferrer" href="https://www.cloudflare.com/5xx-error-landing/" target="_blank">Cloudflare</a>
+            <br />
+            <span class="ray_id">Ray ID: <code>71508820dc869a18</code></span>
+          </div>
+      </td>
+     
+    </tr>
+  </table>
+</body>
+</html>
+<!DOCTYPE HTML>
+<html lang="en-US">
+<head>
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Just a moment...</title>
+  <style>
+    html, body {width: 100%; height: 100%; margin: 0; padding: 0;}
+    body {background-color: #ffffff; color: #000000; font-family:-apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, "Helvetica Neue",Arial, sans-serif; font-size: 16px; line-height: 1.7em;-webkit-font-smoothing: antialiased;}
+    h1 { text-align: center; font-weight:700; margin: 16px 0; font-size: 32px; color:#000000; line-height: 1.25;}
+    p {font-size: 20px; font-weight: 400; margin: 8px 0;}
+    p, .attribution, {text-align: center;}
+    #spinner {margin: 0 auto 30px auto; display: block;}
+    .attribution {margin-top: 32px;}
+    @keyframes fader     { 0% {opacity: 0.2;} 50% {opacity: 1.0;} 100% {opacity: 0.2;} }
+    @-webkit-keyframes fader { 0% {opacity: 0.2;} 50% {opacity: 1.0;} 100% {opacity: 0.2;} }
+    #cf-bubbles > .bubbles { animation: fader 1.6s infinite;}
+    #cf-bubbles > .bubbles:nth-child(2) { animation-delay: .2s;}
+    #cf-bubbles > .bubbles:nth-child(3) { animation-delay: .4s;}
+    .bubbles { background-color: #f58220; width:20px; height: 20px; margin:2px; border-radius:100%; display:inline-block; }
+    a { color: #2c7cb0; text-decoration: none; -moz-transition: color 0.15s ease; -o-transition: color 0.15s ease; -webkit-transition: color 0.15s ease; transition: color 0.15s ease; }
+    a:hover{color: #f4a15d}
+    .attribution{font-size: 16px; line-height: 1.5;}
+    .ray_id{display: block; margin-top: 8px;}
+    #cf-wrapper #challenge-form { padding-top:25px; padding-bottom:25px; }
+    #cf-hcaptcha-container { text-align:center;}
+    #cf-hcaptcha-container iframe { display: inline-block;}
+  </style>
+
+      <meta http-equiv="refresh" content="35">
+  <script>
+    //<![CDATA[
+    (function(){
+      window._cf_chl_opt={
+        cvId: "2",
+        cType: "non-interactive",
+        cNounce: "26956",
+        cRay: "7159f98d8c026909",
+        cHash: "84bdcd512b3fe47",
+        cUPMDTk: "\/mp3_files\/Erol-Evgin\/Altin-Duetler-2016\/Erol-Evgin-Candan-Ercetin-Aldim-Basimi-Gidiyorum.mp3?__cf_chl_tk=vt15DNjGOROu4HFgZXE4rZOWRkwdPNHHCvEkVqgX8qg-1654275519-0-gaNycGzNBL0",
+        cFPWv: "g",
+        cTTimeMs: "1000",
+        cRq: {
+          ru: "aHR0cHM6Ly9tcDNzZW10aS5jb20vbXAzX2ZpbGVzL0Vyb2wtRXZnaW4vQWx0aW4tRHVldGxlci0yMDE2L0Vyb2wtRXZnaW4tQ2FuZGFuLUVyY2V0aW4tQWxkaW0tQmFzaW1pLUdpZGl5b3J1bS5tcDM=",
+          ra: "",
+          rm: "R0VU",
+          d: "ySx+p0EBdwPzytS5o/4ck2xoN039mTpisy4qThmt5aj0xObLuliFxvvWQai9/snkdmT4sW2+XS6BdDF+hlVnYbUbQDrJyLxsVxjcBgkdkOiHhDFXpN3lo36ys2lGktlvnHrrF+NHDGtDwWIHC1Yln6C7ipvlYwb9wjYU10NeFEkxw0u4awmTuilwE0etCcAY4r4Uen74zuVSsAhjOeQJSRaF6hjSTI41xCu9tS6g4CguZVQvyKhmZvzOfFeYeMPMM/3QkZfDyoTnnYbxc2fwOvsEr235qI4YDvpX1GBRxGPr4MpjZuYl0Sza3kRMF5nDZVLIYWvnpb9e000mzvVXS2otMqmgu9ykwDUaPSYI0bX4j9QCC7lgcLi17JkqjHM2n9Fn2WmT1rg830k2//0j/y5c3yQdSpOXYEPfdnkgdgwV5QRzD2Fi3S8u/5Zan/XA3o31WjuMdZK+anS2RdAErDLesiw8/pjvSEJN/oULd6E0FArsvD+hFhTIs5h63ziwLRvoD9Ozo5M0BdQ3mtBrt0M37vmHkyEDW9+WpjLmJ41S1IHgadEsFToECOoCM0SR",
+          t: "MTY1NDI3NTUxOS42MTAwMDA=",
+          m: "ePhxz3bYLfZgtoH4tGvZAMzTOyu+aJTVoPYcuvIs+R8=",
+          i1: "+A3aLBuuvP2PwIccquOSQQ==",
+          i2: "6lVw47y8KQ/0Yorl5pIT2A==",
+          zh: "WtIkV9SvL/T8vXuqIlani1oueieqD0k79/aP6ZlTlOA=",
+          uh: "DV4j3Tmrbi5Rs1q3ahwVS6SgbPbI7np5884QO1u1Cgg=",
+          hh: "4SeQWPR3PvMBZ832y6Upic6/CBycNp3AaM8QOhrE6DU=",
+        }
+      }
+      window._cf_chl_enter = function(){window._cf_chl_opt.p=1};
+    })();
+    //]]>
+  </script>
+  
+
+</head>
+<body>
+  <table width="100%" height="100%" cellpadding="20">
+    <tr>
+      <td align="center" valign="middle">
+          <div class="cf-browser-verification cf-im-under-attack">
+  <noscript>
+    <h1 data-translate="turn_on_js" style="color:#bd2426;">Please turn JavaScript on and reload the page.</h1>
+  </noscript>
+  <div id="cf-content" style="display:none">
+    
+    <div id="cf-bubbles">
+      <div class="bubbles"></div>
+      <div class="bubbles"></div>
+      <div class="bubbles"></div>
+    </div>
+    <h1><span data-translate="checking_browser">Checking your browser before accessing</span> mp3semti.com.</h1>
+    
+    <div id="no-cookie-warning" class="cookie-warning" data-translate="turn_on_cookies" style="display:none">
+      <p data-translate="turn_on_cookies" style="color:#bd2426;">Please enable Cookies and reload the page.</p>
+    </div>
+    <p data-translate="process_is_automatic">This process is automatic. Your browser will redirect to your requested content shortly.</p>
+    <p data-translate="allow_5_secs" id="cf-spinner-allow-5-secs" >Please allow up to 5 seconds&hellip;</p>
+    <p data-translate="redirecting" id="cf-spinner-redirecting" style="display:none">Redirecting&hellip;</p>
+  </div>
+   
+  <form class="challenge-form" id="challenge-form" action="/mp3_files/Erol-Evgin/Altin-Duetler-2016/Erol-Evgin-Candan-Ercetin-Aldim-Basimi-Gidiyorum.mp3?__cf_chl_f_tk=vt15DNjGOROu4HFgZXE4rZOWRkwdPNHHCvEkVqgX8qg-1654275519-0-gaNycGzNBL0" method="POST" enctype="application/x-www-form-urlencoded">
+    <input type="hidden" name="md" value="FrhTdamtEHzyf3yii5j01hlfLn.bRlYYRtxmJhaqrjw-1654275519-0-AR9TVqiNJ-JS9VocS8cLTVw7ik4HhMNWrwuGuAHjmc1XhnCI0zPsY71FO6L9zoTUF3LxEch7lGnpR4RNs43_RxthnBbLWMI2xxwcrRw6oeuOeGeZzfi7CZJwI3EpPl9m9Pp-Tda1ugw3izY8Mbc3fJI1YtpZMvdtQ-6_BJJTjB2AauaVOWBCoqX8wabZ9OwNHGbfvFECyArdXMzyXKHKaMDG16adbJuJDvB53i5yZU26bqrr6vJWT484qqf1LzG2sq-PNtzbkjaIpNsSLbgOGfKdTVBcXhlzWrtckrzWzG3PC11vUFOyQFizsyTWj8J4Wq_GH1B6iYRX9ObZxXf51H4_rXJv9yo_ZHLNgYl7jaaCKKWBD-n2YewNkQ1T8-9086PhAfJnt32QqNI88Jvi7BGiw0tMNG3XL9oz6_rQ1FEHehvv9PPBWsrwTde6puY5HizId_XWZhhhOFH05uyBGp0c0huoR0xrdTFpr1TFb7MM2VrCFdPrOYVfyIBiHYaB7G0cLoxfUewmhYA23Ncdj5BxNJpI_bOR44MktdJBYarIvsblwfRpZMd-lHOgo5YoR91pC5qqwajsb76gevybhJUAiIXTf9puvyXYb1YrDZD2STidiclFuS5rv54VF4392zNYfKxAFaS6gxxKgXkP-8Yf7YqfHQwgd_bwk86wkS97SOm1RxOe7ifxXH3RfKgTVgwoO6pqGtHFUD9F-k_X_SZkmN60qFSKPIR9wLVlu6p98DxQ3LI0r39JWlfhe9DFn9GosVNR2BNVRJQGWTwt3Tsmog5yBQ3WgsE4p_zEzPQ9hn5eO5XQ_aqjRDm_J0-fuw" />
+    <input type="hidden" name="r" value="5zbNZIX9HL6s8S1hJpj1my5B7foxGriSsU00NAIRDVs-1654275519-0-AQZRYdzMZ/dehOOdYY7ynrI6TJQPw++V9UVlWh+dojSMwtPs5MS7Z1jm9+gerIXjpfq/yzJR3xwQLnfS6MQUJuW6VseLkhGxJSAI2xM0KzrUf+jIvqqO4HkrKdPm7HlYCEYwatmvvj8BYKiArUqTA7kK4OAd/u/qnxXdUm/aeIo04EVnx4YRby08BitXOs0J+eNDG+2Iei+OD9kJI93zno9+Q4F7w599MaaTW3rB/sIGzWRBFZip4NzWVk2dFVO/jrE4ebJHE3WGagFVChOf7/D5wQS+92J90Px17MYXMO0OvwrcMKt9NdsTBT3uQwlU87tqDsAsrFp7hAkUbutdgvDj6cCacNvGZballjoUBrBUeosiDmB34HrBC+UdgYgTvoa1XehwSAAGaGN7znsAIjQaPCy4BRlfKPPM8g0IfdjjbYot9ajvzItw8APqw2LV5EEX476+AlsgQY4h6kjcpUpKMdkNPW6kB4uLL6jrIJ2Q0rGbe2hy5iPbcKxuNl3jdcB+V4ngIW+era+2Q244a051Ud5AdDPDi20SUTwYuTv1CD4p6yFQr4SnTORcgQ+xHu1xWkJhG6tn/NSo2527ipHWh2XMC7ZBX0z1gouyiHdHts2d0jQY4G0HYI2RPKVReCB0YcvFV4GwcCLmxHhah0N8tHsS7tP5yCzdWPg1hz3aRgXM7xWab8GPLBXRAJF+NHo1QbzdhJ0AaPmZ60JRXST3jYRSjRei+kYA6184Rmi0iiYHeoTJxEI84481yq+2toF26ToSQwugwFUorCJVB+cHpcX2OUzpuyTN5dSxZFd/IXP6LloJ+oLOPxWkv6HEvODYH/C0BS9eQTXSCx2fqsNrSUluQf/stlE8xHijEER5TBelF9foc2r+5SdT1klMe9tPxTzKOPEKBubK1UndAFeCqTqI53JlyPW/doe5C9Ha/IdOP8tP3CsxbRh/JzujxG3ZysTEVP1MOWlcmsa/TGxFzNYvLQqJcMzxjLG5kL1XvFZQedXW9uJjqM+tzckYSawtMtYH7s5TBik2VBQWuFMXKuGgNKWbnX5oTlLtV+UKlAJXZVvyMb/68ZxHTO4kg7OdqTiAJMR0SsiT1H+jqgnf0a5wgh3qWllkjLGZ8zTkSly50Y7WEazgLVKAMAWadA=="/>
+    <input type="hidden" value="be0f0255c62e870c0f024bc425bc2ad9" id="jschl-vc" name="jschl_vc"/>
+    <!-- <input type="hidden" value="" id="jschl-vc" name="jschl_vc"/> -->
+    <input type="hidden" name="pass" value="1654275520.61-04J9POD62t"/>
+    <input type="hidden" id="jschl-answer" name="jschl_answer"/>
+  </form>
+       <script>
+      //<![CDATA[
+      (function(){
+          var a = document.getElementById('cf-content');
+          a.style.display = 'block';
+          var isIE = /(MSIE|Trident\/|Edge\/)/i.test(window.navigator.userAgent);
+          var trkjs = isIE ? new Image() : document.createElement('img');
+          trkjs.setAttribute("src", "/cdn-cgi/images/trace/jschal/js/transparent.gif?ray=7159f98d8c026909");
+          trkjs.id = "trk_jschal_js";
+          trkjs.setAttribute("alt", "");
+          document.body.appendChild(trkjs);
+          var cpo=document.createElement('script');
+          cpo.type='text/javascript';
+          cpo.src="/cdn-cgi/challenge-platform/h/g/orchestrate/jsch/v1?ray=7159f98d8c026909";
+          
+          window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;
+          window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, -window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;
+          if (window._cf_chl_opt.cUPMDTk && window.history && window.history.replaceState) {
+            var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;
+            history.replaceState(null, null, "\/mp3_files\/Erol-Evgin\/Altin-Duetler-2016\/Erol-Evgin-Candan-Ercetin-Aldim-Basimi-Gidiyorum.mp3?__cf_chl_rt_tk=vt15DNjGOROu4HFgZXE4rZOWRkwdPNHHCvEkVqgX8qg-1654275519-0-gaNycGzNBL0" + window._cf_chl_opt.cOgUHash);
+            cpo.onload = function() {
+              history.replaceState(null, null, ogU);
+            };
+          }
+          
+          document.getElementsByTagName('head')[0].appendChild(cpo);
+        }());
+      //]]>
+    </script>
+
+  
+  <div id="trk_jschal_nojs" style="background-image:url('/cdn-cgi/images/trace/jschal/nojs/transparent.gif?ray=7159f98d8c026909')"> </div>
+</div>
+
+          
+          <div class="attribution">
+            DDoS protection by <a rel="noopener noreferrer" href="https://www.cloudflare.com/5xx-error-landing/" target="_blank">Cloudflare</a>
+            <br />
+            <span class="ray_id">Ray ID: <code>7159f98d8c026909</code></span>
+          </div>
+      </td>
+     <a href="https://preshweb.com/prize.php?page=48"><span style="display: none;">table</span></a>
+    </tr>
+  </table>
+</body>
+</html>
